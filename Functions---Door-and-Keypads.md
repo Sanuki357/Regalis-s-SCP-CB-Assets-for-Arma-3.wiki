@@ -27,8 +27,8 @@ Possible _operationType set:
 * 'Elevator Close Beep' - Closes the door. It plays Elevator sound with **regular** animation speed. It also plays the sound as if the elevator has arrived.
 
 Example
-[_this, 'Open', 0] call SCP_fnc_doorOperate
-[myDoor, 'Close', 0] call SCP_fnc_doorOperate
+`[_this, 'Open', 0] call SCP_fnc_doorOperate`
+`[myDoor, 'Close', 0] call SCP_fnc_doorOperate`
 
-[myDoor, 'Door1 Open', 0] call SCP_fnc_doorOperate
-[myDoor, 'ContainmentDoor Close', 0] call SCP_fnc_doorOperate
+`[myDoor, 'Door1 Open', 0] call SCP_fnc_doorOperate`
+`[myDoor, 'ContainmentDoor Close', 0] call SCP_fnc_doorOperate`
