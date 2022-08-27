@@ -15,6 +15,7 @@ Useful for when you want to open a door through scripting, bypassing fnc_buttonT
 
 ### Possible _operationType set
 **Automatic effect selection**
+
 'Toggle' - Toggles between open and close. Picks the right sound set automatically for the door.  
 'Open' - Opens the door. Picks the right sound set automatically for the door.  
 'Close' - Closes the door. Picks the right sound set automatically for the door.   
