@@ -9,27 +9,32 @@ Useful for when you want to open a door through scripting, bypassing fnc_buttonT
 
 ### Arguments 
 
-* 0: __object_ - Object to be controlled. _this would work. <OBJECT> 
-* 1: __operationType_ - Determines what sounds and speed coef of animation to be played. They are selected by the pre-defined set of strings.  <STRING>
+* 0: __object_ - Object to be controlled. _this would work. <OBJECT>   
+* 1: __operationType_ - Determines what sounds and speed coef of animation to be played. They are selected by the pre-defined set of strings.  <STRING>   
 * 2: __index_ - Selects which doors to be manipulated in a object with multiple doors. (v0.5) As of now the only it should always be 0 <NUMBER>  
 
 ### Possible _operationType set
 **Automatic effect selection**
-* 'Toggle' - Toggles between open and close. Picks the right sound set automatically for the door.
-* 'Open' - Opens the door. Picks the right sound set automatically for the door.
-* 'Close' - Closes the door. Picks the right sound set automatically for the door.  
+'Toggle' - Toggles between open and close. Picks the right sound set automatically for the door.  
+'Open' - Opens the door. Picks the right sound set automatically for the door.  
+'Close' - Closes the door. Picks the right sound set automatically for the door.   
 
 **Manual**
-* 'Door1 Open' - Opens the door. It plays Door sound with _**regular**_ animation speed.
-* 'Door1 Close' - Closes the door. It plays Door sound with _**regular**_ animation speed.
-* 'HeavyDoor Open' - Opens the door. It plays Heavy Door sound with _**slightly slower**_ animation speed.
-* 'HeavyDoor Close' - Closes the door. It plays Heavy Door sound with _**slightly slower**_ animation speed.
-* 'ContainmentDoor Open' - Opens the door. It plays Containment Door sound with _**much slower**_ animation speed.
-* 'ContainmentDoor Close' - Closes the door. It plays Containment Door sound with _**much slower**_ animation speed.
-* 'Elevator Open' - Opens the door. It plays Elevator sound with _**regular**_ animation speed.
-* 'Elevator Close' - Closes the door. It plays Elevator sound with _**regular**_ animation speed.
-* 'Elevator Open Beep' - Opens the door. It plays Elevator sound with _**regular**_ animation speed. It also plays the sound as if the elevator has arrived.
-* 'Elevator Close Beep' - Closes the door. It plays Elevator sound with _**regular**_ animation speed. It also plays the sound as if the elevator has arrived.  
+
+'Door1 Open' - Opens the door. It plays Door sound with _**regular**_ animation speed.  
+'Door1 Close' - Closes the door. It plays Door sound with _**regular**_ animation speed.  
+
+'HeavyDoor Open' - Opens the door. It plays Heavy Door sound with _**slightly slower**_ animation speed.  
+'HeavyDoor Close' - Closes the door. It plays Heavy Door sound with _**slightly slower**_ animation speed.  
+
+'ContainmentDoor Open' - Opens the door. It plays Containment Door sound with _**much slower**_ animation speed.  
+'ContainmentDoor Close' - Closes the door. It plays Containment Door sound with _**much slower**_ animation speed.  
+
+'Elevator Open' - Opens the door. It plays Elevator sound with _**regular**_ animation speed.  
+'Elevator Close' - Closes the door. It plays Elevator sound with _**regular**_ animation speed.  
+
+'Elevator Open Beep' - Opens the door. It plays Elevator sound with _**regular**_ animation speed. It also plays the sound as if the elevator has arrived.  
+'Elevator Close Beep' - Closes the door. It plays Elevator sound with _**regular**_ animation speed. It also plays the sound as if the elevator has arrived.  
 
 ### Example 
 
