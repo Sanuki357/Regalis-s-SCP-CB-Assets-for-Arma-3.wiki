@@ -55,12 +55,10 @@ TDB: Delay Type: Allows you to set how they delay between activation and deactiv
 
 ### Arguments 
 
-* 0: _[\_targets]_ - Objects to be controlled. _this would work. <OBJECT|ARRAY> 
+* 0: _[\_targets]_ - Objects to be controlled. <OBJECT|ARRAY> 
 * 1: __delayType_ - Determines how delayed the activation and deactivation should be. (v0.5) As for now the only valid option is 'None' <STRING>
 
 ### Example 
-
-`[[_this], 'None'] call SCP_fnc_buttonTrigger`
 
 `[[myDoor], 'None'] call SCP_fnc_buttonTrigger`
 
