@@ -1,5 +1,5 @@
 Welcome to the Regalis-s-SCP-CB-Assets-for-Arma-3 wiki!
 
-![wikiLogo](https://user-images.githubusercontent.com/58515178/187033428-d7883cf1-1297-4579-b8b6-bda7d995195b.png)
+![wikiLogo](https://github.com/Sanuki357/Regalis-s-SCP-CB-Assets-for-Arma-3/assets/58515178/0c4e74e7-7902-4dd2-9fa1-83072786ac0d)
 
 This wiki documents about functions and how to use them to your advantage.
