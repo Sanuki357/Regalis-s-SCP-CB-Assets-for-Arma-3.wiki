@@ -5,7 +5,7 @@ This performs the risky item exchange on the player, and has be called locally t
 
 TBD: give mission creators more control over what items the hole can dispense.
 
-When this is called for the first time for the specific _object, it creates a 2 arrays of item pool, each containing around 5 to 20 items.
+When this is called for the first time for the specific player, it creates a 2 arrays of item pool, each containing around 5 to 20 items.
 One of item pool is for common and items and other for the rare items.  
 Common items are magazines, attachments, and miscellaneous items.  
 Rare items are weapons, uniforms, vests, and backpacks.
