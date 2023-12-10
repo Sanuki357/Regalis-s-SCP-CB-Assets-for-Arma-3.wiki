@@ -5,4 +5,4 @@
 ---
 This wiki documents about features and functions of [SCP - Regalis's Containment Breach Assets](https://steamcommunity.com/sharedfiles/filedetails/?id=2560357734).
 
-Currently, this wiki is based on **v0.5.2** of the Steam Workshop build.
+Currently, this wiki is based on **v0.6.0** of the Steam Workshop build.
