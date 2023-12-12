@@ -2,23 +2,23 @@
 > z\RegalisSCP_CB\addons\anomaly\functions\173\\...  
 > z\RegalisSCP_CB\addons\anomaly\functions\misc\\...
 
-The vision check for SCP-173 to move out of sight of units are done with a line of sight check, brightness of light shining the sculpture, and distance.
+The vision check for SCP-173 to move out of sight of units is done with a line of sight check, brightness of light shining the sculpture, and distance.
 
-It will decide move once the following checks are met:
+It will decide to move once the following checks are met:
 1. If any victims are not within the 500m radius, SCP-173 will remain still.
-2. The victim does not have `SCP_CB_173_Ignore` variable set to true.
+2. The victim does not have the `SCP_CB_173_Ignore` variable set to true.
 3. The victim is facing away. The view cone for a unit is roughly 90° horizontally and 60° vertically.  
-4. No object are obstructing the vision.  
-5. The sculpture is not well lit by sunlight or other illumination.
+4. No objects are obstructing the vision.  
+5. The sculpture is not well-lit by sunlight or other illumination.
 
 Once these are checked, SCP-173 will move close to the victim using [agent](https://community.bistudio.com/wiki/createAgent) to find the path.  
-It will move to anywhere a regular AI can moved to. E.g. inside a building with appropriate Path LOD, which do come with the facility of this mod.
+It will move to anywhere a regular AI can move to. E.g. inside a building with appropriate Path LOD, which does come with the facility of this mod.
 
 Once the sculpture is close enough to the victim, it will kill the victim with a _crunch_.
 
-A specified unit can be ignored by SCP-173 by setting `SCP_CB_173_Ignore` variable to true.  
-For example this is useful when you want to protect Zeus from being killed while staying near to your players.  
-Or, to make a fun situation where players must find out who is not being targeted by SCP-173 and kill that player, while avoiding getting killed by SCP-173.  
+A specified unit can be ignored by SCP-173 by setting the `SCP_CB_173_Ignore` variable to true.  
+For example, this is useful when you want to protect Zeus from being killed while staying near your players.  
+Or, to make a fun situation where players must find out who is not being targeted by SCP-173 and kill that player while avoiding getting killed by SCP-173.  
 Example: `myUnit setVariable ["SCP_CB_173_Ignore", true];`
 
 ## Item Exchange mechanic for SCP-1162 "A Hole in the Wall"
