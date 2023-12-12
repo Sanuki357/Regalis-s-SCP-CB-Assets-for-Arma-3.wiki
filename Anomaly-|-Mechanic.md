@@ -11,7 +11,7 @@ It will decide to move once the following checks are met:
 4. No objects are obstructing the vision.  
 5. The sculpture is not well-lit by sunlight or other illumination.
 
-Once these are checked, SCP-173 will move close to the victim using [agent](https://community.bistudio.com/wiki/createAgent) to find the path.  
+Once these are checked, SCP-173 will move close to the closest victim using [agent](https://community.bistudio.com/wiki/createAgent) to find the path.  
 It will move to anywhere a regular AI can move to. E.g. inside a building with appropriate Path LOD, which does come with the facility of this mod.
 
 Once the sculpture is close enough to the victim, it will kill the victim with a _crunch_.
