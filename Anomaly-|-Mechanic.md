@@ -9,7 +9,7 @@ It will decide to move once the following checks are met:
 2. The victim does not have the `SCP_CB_173_Ignore` variable set to true.
 3. The victim is facing away. The view cone for a unit is roughly 90° horizontally and 60° vertically.  
 4. No objects are obstructing the vision.  
-5. The sculpture is not well-lit by sunlight or other illumination.
+5. The sculpture is not well-lit by sunlight or other illumination. Or is viewed by a unit with NVG.
 
 Once these are checked, SCP-173 will move close to the closest victim using [agent](https://community.bistudio.com/wiki/createAgent) to find the path.  
 It will move to anywhere a regular AI can move to. E.g. inside a building with appropriate Path LOD, which does come with the facility of this mod.
