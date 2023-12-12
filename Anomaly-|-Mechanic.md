@@ -16,6 +16,8 @@ It will move to anywhere a regular AI can move to. E.g. inside a building with a
 
 Once the sculpture is close enough to the victim, it will kill the victim with a _crunch_.
 
+Both player-controlled unit and AI unit has the view cone.
+
 A specified unit can be ignored by SCP-173 by setting the `SCP_CB_173_Ignore` variable to true.  
 For example, this is useful when you want to protect Zeus from being killed while staying near your players.  
 Or, to make a fun situation where players must find out who is not being targeted by SCP-173 and kill that player while avoiding getting killed by SCP-173.  
